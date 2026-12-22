@@ -146,6 +146,6 @@ MIT. See [LICENSE](LICENSE).
 
 ---
 
-A passion project by [Darren Alderman](https://github.com/amblemind).
+A passion project by [Darren Alderman](https://github.com/amblemind). © AmbleMind LLC
 
 Not affiliated with or endorsed by Google. Google Chrome is a trademark of Google LLC.
